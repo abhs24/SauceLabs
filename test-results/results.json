@@ -1,0 +1,85 @@
+{
+  "config": {
+    "configFile": "/Users/abhijeetjagtap/Test_Automation/playwright.config.js",
+    "rootDir": "/Users/abhijeetjagtap/Test_Automation/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/Users/abhijeetjagtap/Test_Automation/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/abhijeetjagtap/Test_Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.57.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "SyntaxError: /Users/abhijeetjagtap/Test_Automation/tests/checkout.spec.js: 'import' and 'export' may only appear at the top level. (31:6)\n\n\u001b[0m \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Login with valid credentials'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 30 |\u001b[39m       \u001b[36mconst\u001b[39m { username\u001b[33m,\u001b[39m password } \u001b[33m=\u001b[39m \u001b[33mTEST_DATA\u001b[39m\u001b[33m.\u001b[39m\u001b[33mUSER\u001b[39m\u001b[33m.\u001b[39m\u001b[33mSTANDARD_USER\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m       \u001b[36mimport\u001b[39m { test\u001b[33m,\u001b[39m expect } \u001b[36mfrom\u001b[39m \u001b[32m'@playwright/test'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mLoginPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/login.page.js'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mProductsPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/products.page.js'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mCartPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/cart.page.js'\u001b[39m\u001b[33m;\u001b[39m\u001b[0m",
+      "stack": "SyntaxError: /Users/abhijeetjagtap/Test_Automation/tests/checkout.spec.js: 'import' and 'export' may only appear at the top level. (31:6)\n\n\u001b[0m \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Login with valid credentials'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 30 |\u001b[39m       \u001b[36mconst\u001b[39m { username\u001b[33m,\u001b[39m password } \u001b[33m=\u001b[39m \u001b[33mTEST_DATA\u001b[39m\u001b[33m.\u001b[39m\u001b[33mUSER\u001b[39m\u001b[33m.\u001b[39m\u001b[33mSTANDARD_USER\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m       \u001b[36mimport\u001b[39m { test\u001b[33m,\u001b[39m expect } \u001b[36mfrom\u001b[39m \u001b[32m'@playwright/test'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m       \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mLoginPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/login.page.js'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mProductsPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/products.page.js'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mCartPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/cart.page.js'\u001b[39m\u001b[33m;\u001b[39m\u001b[0m",
+      "location": {
+        "file": "/Users/abhijeetjagtap/Test_Automation/tests/checkout.spec.js",
+        "line": 31,
+        "column": 6
+      },
+      "snippet": "\u001b[90m   at \u001b[39mcheckout.spec.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m test\u001b[33m.\u001b[39mstep(\u001b[32m'Login with valid credentials'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m () \u001b[33m=>\u001b[39m {\n \u001b[90m 30 |\u001b[39m       \u001b[36mconst\u001b[39m { username\u001b[33m,\u001b[39m password } \u001b[33m=\u001b[39m \u001b[33mTEST_DATA\u001b[39m\u001b[33m.\u001b[39m\u001b[33mUSER\u001b[39m\u001b[33m.\u001b[39m\u001b[33mSTANDARD_USER\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m       \u001b[36mimport\u001b[39m { test\u001b[33m,\u001b[39m expect } \u001b[36mfrom\u001b[39m \u001b[32m'@playwright/test'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m      \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mLoginPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/login.page.js'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 33 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mProductsPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/products.page.js'\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m       \u001b[36mimport\u001b[39m { \u001b[33mCartPage\u001b[39m } \u001b[36mfrom\u001b[39m \u001b[32m'../src/pages/cart.page.js'\u001b[39m\u001b[33m;\u001b[39m\u001b[0m"
+    },
+    {
+      "message": "Error: No tests found",
+      "stack": "Error: No tests found"
+    }
+  ],
+  "stats": {
+    "startTime": "2025-12-02T12:05:22.407Z",
+    "duration": 27.061999999999955,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

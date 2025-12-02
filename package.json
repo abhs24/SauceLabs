@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "saucedemo-playwright",
   "version": "1.0.0",
   "description": "Automated test suite for Sauce Labs demo website using Playwright",
@@ -11,5 +12,28 @@
   "license": "MIT",
   "devDependencies": {
     "@playwright/test": "^1.41.2"
+=======
+  "name": "saucelabs-checkout-automation",
+  "version": "1.0.0",
+  "description": "Automated test suite for Sauce Labs demo e-commerce website",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e-commerce"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+>>>>>>> 230b386 (Sauce Demo Test Suit)
   }
 }
