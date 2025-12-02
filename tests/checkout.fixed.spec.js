@@ -1,28 +1,10 @@
-import { test, expect } from '@playwright/test';
-import { LoginPage } from '../src/pages/login.page.js';
-import { ProductsPage } from '../src/pages/products.page.js';
-import { CartPage } from '../src/pages/cart.page.js';
-import { CheckoutPage } from '../src/pages/checkout.page.js';
+import { test, expect } from './fixtures.js';
 import { TEST_DATA, getRandomProductIndices } from '../src/utils/test-data.js';
 
 test.describe('Sauce Labs E-Commerce Checkout Flow (fixed file)', () => {
-  let loginPage;
-  let productsPage;
-  let cartPage;
-  let checkoutPage;
-
-  test.beforeEach(async ({ page }) => {
-    loginPage = new LoginPage(page);
-    productsPage = new ProductsPage(page);
-    cartPage = new CartPage(page);
-    checkoutPage = new CheckoutPage(page);
-
-    // Navigate to the application
-    await loginPage.goto();
-  });
-
-  test('Complete checkout flow', async () => {
+  test('Complete checkout flow', async ({ loginPage, productsPage, cartPage, checkoutPage }) => {
     await test.step('Navigate to login page', async () => {
+      await loginPage.goto();
       expect(await loginPage.isLoginPageDisplayed()).toBeTruthy();
     });
 
