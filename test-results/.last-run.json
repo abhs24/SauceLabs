@@ -1,8 +1,0 @@
-{
-<<<<<<< HEAD
-  "status": "passed",
-=======
-  "status": "failed",
->>>>>>> 230b386 (Sauce Demo Test Suit)
-  "failedTests": []
-}
